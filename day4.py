@@ -108,3 +108,72 @@ print(result1)
 print(result2)
 print(result3)
 print(result4) 
+def calculate_price(name,price,discount=1):
+    final_price=price*discount
+    print(f"商品：{name}")
+    print(f"折后价格：{final_price}")
+    if final_price>100:
+        print("价格较高")
+    else:
+        print("价格合理")
+    return name,final_price
+result1,result2=calculate_price("电脑",800)
+result3,result4=calculate_price("鼠标",99) 
+print(result1)
+print(result2)
+print(result3)
+print(result4)
+def calculate_price(name,price,discount=1):
+    final_price=price*discount
+    print(f"折后价格:{final_price}")
+    if final_price>100:
+        print("价格较高")
+    else:
+        print("价格合理")
+    return name,final_price
+result1,result2=calculate_price("电脑",800,0.8)
+result3,result4=calculate_price("鼠标",99)
+result5,result6=calculate_price("手机",200,0.5)
+def student_score(name,score,city="北京"):
+    print(f"学生姓名:{name}")
+    print(f"学生成绩:{score}")
+    print(f"所在城市:{city}")
+    if score>=90:
+        print("及格")
+    elif score>=60:
+        print("及格")
+    else:
+        print("不及格")
+    return name,score
+result1,result2=student_score("Tom",95)
+result3,result4=student_score("Jack",75,"上海")
+result5,result6=student_score("Alice",55,"深圳")
+print(result1)
+print(result2)
+print(result3)
+print(result4)
+print(result5)
+print(result6)
+def calculate_price(name,price,discount=1):
+    final_price=price*discount
+    print(f"商品名称:{name}")
+    print(f"商品折后价:{final_price}")
+    if final_price>100:
+        print("价格较高")
+    else:
+        print ("价格合理")
+    return name,final_price
+result1,result2=calculate_price("电脑",800,0.8)
+result3,result4=calculate_price("鼠标",99)
+result5,result6=calculate_price("手机",200,0.5)
+print(result1)
+print(result2)
+print(result3)
+print(result4)
+print(result5)
+print(result6)
+total_price=0
+total_price+=result2
+total_price+=result4
+total_price+=result6
+print(f"三个商品价格总和:{total_price}")
